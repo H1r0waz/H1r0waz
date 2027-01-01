@@ -18,6 +18,8 @@
   <img src="./assets/badge-agentes.svg" alt="Agentes" width="111" height="30">
 </p>
 
+<p align="center"><em>Automatizo flujos de trabajo y desarrollo asistentes con IA.</em></p>
+
 <p align="center">
   <img src="./assets/separador-alquimico-pulso.svg" alt="" width="186" height="20">
 </p>
