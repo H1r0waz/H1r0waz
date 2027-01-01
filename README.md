@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner-h1r0waz.png" alt="H1r0waz en letras violetas junto al alquimista en su taller" width="100%">
+  <img src="./assets/banner-h1r0waz-pulso.svg" alt="H1r0waz en letras violetas junto al alquimista en su taller" width="100%">
 </p>
 
 <p align="center">
