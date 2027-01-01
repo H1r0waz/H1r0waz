@@ -21,6 +21,10 @@
 <p align="center"><em>Automatizo flujos de trabajo y desarrollo asistentes con IA.</em></p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/bruno-viciconte-881b53234"><img src="./assets/contacto-linkedin.svg" alt="LinkedIn de Bruno Viciconte" width="92" height="24"></a>
+</p>
+
+<p align="center">
   <img src="./assets/separador-alquimico-pulso.svg" alt="" width="186" height="20">
 </p>
 
