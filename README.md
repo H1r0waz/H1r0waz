@@ -15,6 +15,10 @@
 </p>
 
 <p align="center">
+  <img src="./assets/separador-alquimico.svg" alt="" width="186" height="20">
+</p>
+
+<p align="center">
   <img src="./assets/cuaderno-alquimista.png" alt="Tres viñetas de alquimia industrial: un diagrama en un cuaderno, un engranaje en el torno y un artefacto de latón terminado" width="100%">
 </p>
 
