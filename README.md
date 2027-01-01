@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <strong>Desarrollo full stack</strong><br>
-  Construyo aplicaciones para pequeños negocios.
+  <strong>IA aplicada y agentes</strong><br>
+  Construyo aplicaciones y automatizaciones con IA.
 </p>
 
 <p align="center">
