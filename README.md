@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner-alquimista.png" alt="Alquimista en un taller de latón con un círculo de transmutación iluminado" width="100%">
+  <img src="./assets/banner-h1r0waz.png" alt="H1r0waz en letras violetas junto al alquimista en su taller" width="100%">
 </p>
 
 <h1 align="center">H1r0waz</h1>
