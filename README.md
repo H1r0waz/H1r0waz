@@ -12,6 +12,9 @@
   <img src="./assets/badge-typescript-logo.svg" alt="TypeScript" width="126" height="30">
   <img src="./assets/badge-python-logo.svg" alt="Python" width="102" height="30">
   <img src="./assets/badge-postgresql-logo.svg" alt="PostgreSQL" width="130" height="30">
+  <img src="./assets/badge-ia.svg" alt="IA" width="61" height="30">
+  <img src="./assets/badge-machine-learning.svg" alt="Machine Learning" width="166" height="30">
+  <img src="./assets/badge-agentes.svg" alt="Agentes" width="111" height="30">
 </p>
 
 <p align="center">
