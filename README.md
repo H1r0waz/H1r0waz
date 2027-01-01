@@ -2,8 +2,6 @@
   <img src="./assets/banner-h1r0waz.png" alt="H1r0waz en letras violetas junto al alquimista en su taller" width="100%">
 </p>
 
-<h1 align="center">H1r0waz</h1>
-
 <p align="center">
   <strong>Desarrollo full stack</strong><br>
   Construyo aplicaciones para pequeños negocios.
