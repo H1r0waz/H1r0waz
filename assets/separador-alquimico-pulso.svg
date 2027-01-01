@@ -15,7 +15,17 @@
       <path d="m93 4 6 6-6 6-6-6zM89 6h8v8h-8z"/>
     </g>
   </defs>
-  <g fill="none" filter="url(#halo)">
+  <style>
+    .pulso { opacity: .78; }
+    @media (prefers-reduced-motion: no-preference) {
+      .pulso { animation: luz-violeta 6s ease-in-out infinite; }
+    }
+    @keyframes luz-violeta {
+      0%, 100% { opacity: .40; }
+      50% { opacity: 1; }
+    }
+  </style>
+  <g class="pulso" fill="none" filter="url(#halo)">
     <use href="#lineas" stroke="url(#violeta)" stroke-width="2.2" opacity=".57"/>
     <use href="#sello" stroke="#ac62f0" stroke-width="2.25" opacity=".70"/>
   </g>
