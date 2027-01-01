@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="186" height="20" viewBox="0 0 186 20">
+  <defs>
+    <linearGradient id="violeta" x1="0" x2="186" y1="0" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a67bcf" stop-opacity="0"/>
+      <stop offset=".42" stop-color="#c79df0" stop-opacity=".82"/>
+      <stop offset=".58" stop-color="#c79df0" stop-opacity=".82"/>
+      <stop offset="1" stop-color="#a67bcf" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="halo" x="-8" y="-6" width="202" height="32" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.55"/>
+    </filter>
+    <path id="lineas" d="M2 10h79m24 0h79"/>
+    <g id="sello">
+      <circle cx="93" cy="10" r="8"/>
+      <path d="m93 4 6 6-6 6-6-6zM89 6h8v8h-8z"/>
+    </g>
+  </defs>
+  <g fill="none" filter="url(#halo)">
+    <use href="#lineas" stroke="url(#violeta)" stroke-width="2.2" opacity=".57"/>
+    <use href="#sello" stroke="#ac62f0" stroke-width="2.25" opacity=".70"/>
+  </g>
+  <use href="#lineas" fill="none" stroke="url(#violeta)"/>
+  <use href="#sello" fill="none" stroke="#c49be8" stroke-width=".95" stroke-opacity=".90"/>
+  <path d="m93 8.8 1.2 1.2-1.2 1.2-1.2-1.2z" fill="#e3c6ff"/>
+</svg>

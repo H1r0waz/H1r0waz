@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/separador-alquimico.svg" alt="" width="186" height="20">
+  <img src="./assets/separador-alquimico-brillo.svg" alt="" width="186" height="20">
 </p>
 
 <p align="center">
