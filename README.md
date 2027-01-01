@@ -8,6 +8,13 @@
 </p>
 
 <p align="center">
+  <img src="./assets/badge-react.svg" alt="React" width="79" height="26">
+  <img src="./assets/badge-typescript.svg" alt="TypeScript" width="109" height="26">
+  <img src="./assets/badge-python.svg" alt="Python" width="88" height="26">
+  <img src="./assets/badge-postgresql.svg" alt="PostgreSQL" width="113" height="26">
+</p>
+
+<p align="center">
   <img src="./assets/cuaderno-alquimista.png" alt="Tres viñetas de alquimia industrial: un diagrama en un cuaderno, un engranaje en el torno y un artefacto de latón terminado" width="100%">
 </p>
 
