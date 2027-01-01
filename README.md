@@ -8,10 +8,10 @@
 </p>
 
 <p align="center">
-  <img src="./assets/badge-react-logo.svg" alt="React" width="79" height="26">
-  <img src="./assets/badge-typescript-logo.svg" alt="TypeScript" width="109" height="26">
-  <img src="./assets/badge-python-logo.svg" alt="Python" width="88" height="26">
-  <img src="./assets/badge-postgresql-logo.svg" alt="PostgreSQL" width="113" height="26">
+  <img src="./assets/badge-react-logo.svg" alt="React" width="91" height="30">
+  <img src="./assets/badge-typescript-logo.svg" alt="TypeScript" width="126" height="30">
+  <img src="./assets/badge-python-logo.svg" alt="Python" width="102" height="30">
+  <img src="./assets/badge-postgresql-logo.svg" alt="PostgreSQL" width="130" height="30">
 </p>
 
 <p align="center">
