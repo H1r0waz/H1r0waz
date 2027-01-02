@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2172" height="724" viewBox="0 0 2172 724" role="img" aria-labelledby="title desc">
+  <title id="title">Laboratorio IA · automatización de documentos</title>
+  <desc id="desc">Flujo de tres pasos: ingreso de documento, extracción de datos con IA y revisión humana.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#08152f"/><stop offset="1" stop-color="#101c3c"/></linearGradient>
+    <linearGradient id="edge" x2="1" y2="1"><stop stop-color="#39d8ff"/><stop offset=".53" stop-color="#9380ff"/><stop offset="1" stop-color="#39d8ff"/></linearGradient>
+    <linearGradient id="tile" x2="0" y2="1"><stop stop-color="#15264a"/><stop offset="1" stop-color="#0b1731"/></linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="2172" height="724" rx="34" fill="url(#bg)" stroke="url(#edge)" stroke-width="5"/>
+  <path d="M42 79h2088M42 644h2088" stroke="#24365e" stroke-width="2"/>
+  <g fill="#a895ff"><circle cx="75" cy="51" r="7"/><circle cx="105" cy="51" r="7" opacity=".7"/><circle cx="135" cy="51" r="7" opacity=".45"/></g>
+  <g>
+    <rect x="48" y="137" width="624" height="440" rx="24" fill="url(#tile)" stroke="#36d8ff" stroke-width="3"/>
+    <rect x="774" y="137" width="624" height="440" rx="24" fill="url(#tile)" stroke="#8c78ff" stroke-width="3"/>
+    <rect x="1500" y="137" width="624" height="440" rx="24" fill="url(#tile)" stroke="#36d8ff" stroke-width="3"/>
+    <path d="M48 176v-39h58m566 0h-58m-566 401v39h58m566 0h-58M774 176v-39h58m566 0h-58m-566 401v39h58m566 0h-58M1500 176v-39h58m566 0h-58m-566 401v39h58m566 0h-58" fill="none" stroke="#a78dff" stroke-width="5"/>
+  </g>
+  <g fill="none" stroke="#64ddff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M695 355h53m-22-22 22 22-22 22"/><path d="M1421 355h53m-22-22 22 22-22 22"/>
+  </g>
+  <g>
+    <path d="M245 219h183l63 63v169H245z" fill="#e6eeff" stroke="#77ccff" stroke-width="4"/>
+    <path d="M428 219v63h63" fill="#bdcff0" stroke="#77ccff" stroke-width="4"/>
+    <rect x="278" y="312" width="104" height="17" rx="8" fill="#8799bd"/><rect x="278" y="348" width="189" height="12" rx="6" fill="#9eacc6"/>
+    <rect x="278" y="378" width="168" height="12" rx="6" fill="#9eacc6"/><rect x="278" y="408" width="184" height="12" rx="6" fill="#9eacc6"/>
+    <rect x="278" y="448" width="80" height="7" rx="3" fill="#687b9e"/><rect x="369" y="448" width="90" height="7" rx="3" fill="#687b9e"/>
+    <circle cx="354" cy="246" r="26" fill="#122344" stroke="#46d7ff" stroke-width="4"/><path d="M345 246h18m-9-9v18" stroke="#9beaff" stroke-width="5"/>
+  </g>
+  <g>
+    <rect x="827" y="225" width="235" height="250" rx="14" fill="#e6eeff" stroke="#9b88ff" stroke-width="4"/>
+    <path d="M860 276h137m-137 33h165m-165 33h118m-118 33h152" stroke="#9caec9" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="1127" cy="349" r="111" fill="#121e42" stroke="#9c81ff" stroke-width="4" filter="url(#glow)"/>
+    <circle cx="1127" cy="349" r="79" fill="none" stroke="#634de0" stroke-width="3" stroke-dasharray="9 12"/>
+    <path d="M1127 278 1191 315v73l-64 37-64-37v-73z" fill="#1c2d59" stroke="#ad9bff" stroke-width="4"/>
+    <circle cx="1127" cy="350" r="24" fill="#a68cff"/><circle cx="1127" cy="278" r="8" fill="#52dcff"/><circle cx="1191" cy="315" r="8" fill="#52dcff"/><circle cx="1191" cy="388" r="8" fill="#52dcff"/><circle cx="1127" cy="425" r="8" fill="#52dcff"/><circle cx="1063" cy="388" r="8" fill="#52dcff"/><circle cx="1063" cy="315" r="8" fill="#52dcff"/>
+    <path d="M1239 265h100m-100 35h72m-72 83h100m-100 35h80" stroke="#8e78ff" stroke-width="14" stroke-linecap="round"/>
+  </g>
+  <g>
+    <rect x="1572" y="220" width="480" height="61" rx="13" fill="#17294c" stroke="#3ddaff" stroke-width="2"/>
+    <rect x="1572" y="302" width="480" height="61" rx="13" fill="#17294c" stroke="#3ddaff" stroke-width="2"/>
+    <rect x="1572" y="384" width="480" height="61" rx="13" fill="#17294c" stroke="#3ddaff" stroke-width="2"/>
+    <rect x="1572" y="466" width="480" height="61" rx="13" fill="#17294c" stroke="#3ddaff" stroke-width="2"/>
+    <g fill="none" stroke="#6be2ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="m1600 250 12 12 24-28"/><path d="m1600 332 12 12 24-28"/><path d="m1600 414 12 12 24-28"/><path d="m1600 496 12 12 24-28"/></g>
+    <path d="M1660 250h340m-340 82h310m-310 82h335m-335 82h284" stroke="#91a6cb" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  <g font-family="Arial,sans-serif" text-anchor="middle">
+    <text x="360" y="537" fill="#eef3ff" font-size="72" font-weight="700" letter-spacing=".5">DOCUMENTO</text>
+    <text x="1086" y="537" fill="#eef3ff" font-size="72" font-weight="700" letter-spacing=".5">EXTRACCIÓN IA</text>
+    <text x="1812" y="537" fill="#eef3ff" font-size="72" font-weight="700" letter-spacing=".5">REVISIÓN</text>
+  </g>
+</svg>

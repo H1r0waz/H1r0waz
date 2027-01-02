@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner-h1r0waz-pulso.svg" alt="H1r0waz en letras violetas junto al alquimista en su taller" width="100%">
+  <img src="./assets/banner-h1r0waz-hud.svg" alt="Ciudad flotante y panel HUD en azul noche y cian, con acentos violetas" width="100%">
 </p>
 
 <p align="center">
@@ -25,11 +25,11 @@
 </p>
 
 <p align="center">
-  <img src="./assets/separador-alquimico-pulso.svg" alt="" width="186" height="20">
+  <img src="./assets/separador-hud.svg" alt="" width="240" height="24">
 </p>
 
 <p align="center">
-  <img src="./assets/cuaderno-alquimista.png" alt="Tres viñetas de alquimia industrial: un diagrama en un cuaderno, un engranaje en el torno y un artefacto de latón terminado" width="100%">
+  <img src="./assets/laboratorio-documentos-hud.svg" alt="Flujo de automatización documental con IA: ingreso, extracción y revisión" width="100%">
 </p>
 
-<p align="center"><em>Cuaderno de taller</em></p>
+<p align="center"><em>Laboratorio IA · código privado</em></p>

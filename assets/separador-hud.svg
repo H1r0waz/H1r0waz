@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="48" viewBox="0 0 480 48" role="img" aria-label="Separador HUD en cian y violeta">
+  <defs>
+    <linearGradient id="cyan" x1="0" y1="0" x2="480" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#36d8ff" stop-opacity="0"/>
+      <stop offset=".42" stop-color="#36d8ff" stop-opacity=".82"/>
+      <stop offset=".58" stop-color="#36d8ff" stop-opacity=".82"/>
+      <stop offset="1" stop-color="#36d8ff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-10%" y="-100%" width="120%" height="300%">
+      <feGaussianBlur stdDeviation="2.5"/>
+    </filter>
+  </defs>
+  <g fill="none" stroke="url(#cyan)" stroke-linecap="round">
+    <path d="M8 24h190l18-10h28m-62 10 18 10h26M472 24H282l-18-10h-28m62 10-18 10h-26" stroke-width="4" opacity=".32" filter="url(#glow)"/>
+    <path d="M8 24h190l18-10h28m-62 10 18 10h26M472 24H282l-18-10h-28m62 10-18 10h-26" stroke-width="1.4"/>
+  </g>
+  <path d="m240 12 12 12-12 12-12-12z" fill="#111d3c" stroke="#9a7cff" stroke-width="1.5"/>
+  <path d="m240 19 5 5-5 5-5-5z" fill="#42d8ff"/>
+  <circle cx="205" cy="24" r="2" fill="#9a7cff"/>
+  <circle cx="275" cy="24" r="2" fill="#9a7cff"/>
+</svg>
