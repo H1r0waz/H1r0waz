@@ -1,10 +1,9 @@
 <p align="center">
-  <img src="./assets/banner-h1r0waz-hud.svg" alt="Ciudad flotante y panel HUD en azul noche y cian, con acentos violetas" width="100%">
+  <img src="./assets/banner-aincrad.svg" alt="H1r0waz · Registro de aventurero de IA aplicada y agentes, con un castillo flotante entre nubes" width="100%">
 </p>
 
 <p align="center">
-  <strong>IA aplicada y agentes</strong><br>
-  Construyo aplicaciones y automatizaciones con IA.
+  Desarrollo aplicaciones, asistentes y flujos de trabajo con IA.
 </p>
 
 <p align="center">
@@ -18,8 +17,6 @@
   <img src="./assets/badge-agentes.svg" alt="Agentes" width="111" height="30">
 </p>
 
-<p align="center"><em>Automatizo flujos de trabajo y desarrollo asistentes con IA.</em></p>
-
 <p align="center">
   <a href="https://www.linkedin.com/in/bruno-viciconte-881b53234"><img src="./assets/contacto-linkedin.svg" alt="LinkedIn de Bruno Viciconte" width="92" height="24"></a>
 </p>
@@ -28,12 +25,10 @@
   <img src="./assets/separador-hud.svg" alt="" width="240" height="24">
 </p>
 
-### Laboratorio IA · en desarrollo
+### Registro de habilidades
 
-Demo conceptual para explorar la automatización de documentos mediante IA. El flujo propuesto contempla:
+> En Aincrad, cada piso te exige aprender algo nuevo. En mis proyectos suelo avanzar de la misma forma. Primero construyo la interfaz con **React y TypeScript**. Después uso **Python** para automatizar tareas y **PostgreSQL** para guardar y consultar los datos. En los pisos que estoy explorando ahora, trabajo con **IA aplicada, machine learning y agentes** para desarrollar asistentes y automatizar procesos.
 
-1. Ingreso del documento.
-2. Extracción de datos con IA.
-3. Revisión humana de la información.
+### Misión en desarrollo · Laboratorio de documentos
 
-El código permanece privado. Esta ficha describe el concepto y sus etapas previstas; todavía no presenta resultados de una implementación.
+Estoy diseñando un flujo para que una persona pueda cargar un documento, recibir los datos extraídos con IA y revisarlos antes de confirmarlos. El proyecto está en etapa conceptual y su código es privado.

@@ -14,8 +14,8 @@
     <path d="M8 24h190l18-10h28m-62 10 18 10h26M472 24H282l-18-10h-28m62 10-18 10h-26" stroke-width="4" opacity=".32" filter="url(#glow)"/>
     <path d="M8 24h190l18-10h28m-62 10 18 10h26M472 24H282l-18-10h-28m62 10-18 10h-26" stroke-width="1.4"/>
   </g>
-  <path d="m240 12 12 12-12 12-12-12z" fill="#111d3c" stroke="#9a7cff" stroke-width="1.5"/>
-  <path d="m240 19 5 5-5 5-5-5z" fill="#42d8ff"/>
-  <circle cx="205" cy="24" r="2" fill="#9a7cff"/>
-  <circle cx="275" cy="24" r="2" fill="#9a7cff"/>
+  <path d="m240 12 12 12-12 12-12-12z" fill="#103342" stroke="#a5e9e6" stroke-width="1.5"/>
+  <path d="m240 19 5 5-5 5-5-5z" fill="#7adce3"/>
+  <circle cx="205" cy="24" r="2" fill="#a5e9e6"/>
+  <circle cx="275" cy="24" r="2" fill="#a5e9e6"/>
 </svg>
