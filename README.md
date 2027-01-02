@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner-aincrad.svg" alt="H1r0waz · Registro de aventurero de IA aplicada y agentes, con un castillo flotante entre nubes" width="100%">
+  <img src="./assets/banner-aincrad-anime.jpg" alt="Aincrad, una fortaleza de pisos circulares y puentes suspendidos sobre las nubes, ilustrada en estilo anime" width="100%">
 </p>
 
 <p align="center">
