@@ -28,8 +28,12 @@
   <img src="./assets/separador-hud.svg" alt="" width="240" height="24">
 </p>
 
-<p align="center">
-  <img src="./assets/laboratorio-documentos-hud.svg" alt="Flujo de automatización documental con IA: ingreso, extracción y revisión" width="100%">
-</p>
+### Laboratorio IA · en desarrollo
 
-<p align="center"><em>Laboratorio IA · código privado</em></p>
+Demo conceptual para explorar la automatización de documentos mediante IA. El flujo propuesto contempla:
+
+1. Ingreso del documento.
+2. Extracción de datos con IA.
+3. Revisión humana de la información.
+
+El código permanece privado. Esta ficha describe el concepto y sus etapas previstas; todavía no presenta resultados de una implementación.
